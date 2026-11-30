@@ -63,11 +63,11 @@
                 </Buff>
                 <MaintenanceUpgrade>
                   <MaintenanceFactorUpgrade>
-                    <Value><ModValue Insert="$MaintenanceFactorUpgrade_Common"/></Value>
+                    <Value>-50</Value>
                     <Percental>1</Percental>
                   </MaintenanceFactorUpgrade>
                   <WorkforceMaintenanceFactorUpgrade>
-                    <Value><ModValue Insert="$WorkforceFactorUpgrade_Common"/></Value>
+                    <Value>-25</Value>
                     <Percental>1</Percental>
                   </WorkforceMaintenanceFactorUpgrade>
                 </MaintenanceUpgrade>
