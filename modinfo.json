@@ -217,14 +217,6 @@
     "Pastures_ModuleUpgrade_WorkforceFactorUpgrade_Epic":
     {
       "default": "200"
-    },
-    "MaintenanceFactorUpgrade_Common":
-    {
-      "default": "-50"
-    },
-    "WorkforceFactorUpgrade_Common":
-    {
-      "default": "-25"
     }
   }
 }
