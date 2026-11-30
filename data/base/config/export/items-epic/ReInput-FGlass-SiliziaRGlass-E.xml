@@ -82,6 +82,7 @@
                 <Amount>1</Amount> <!-- Max +2 -->
               </Item>
             </InputAmountUpgrade>
+            <FuelDurationPercent>-25</FuelDurationPercent>
           </FactoryUpgrade>
         </Values>
       </Asset>
