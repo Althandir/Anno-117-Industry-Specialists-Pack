@@ -5,28 +5,6 @@
 # GUIDs might be all over the place (not outside of my Range but inside this mod) due to my experiments all the time
 # or my stupid brain getting new Ideas all the time and never finishing something >~<
 
-###  
-#   GUID-Ranges:  
-#   1600000002 - 1600000003
-#   1600000025 - 1600000028
-#   1600000106 - 1600000113
-#   1600000118 - 1600000123
-#   1600000130 - 1600000133 (ReplaceInput)
-#   1600000137 - 1600000138
-#   1600000139 - 1600000140
-#   1600000152 - 1600000153 + 1600000XXX
-#   1600000154 - 1600000155
-#   1600000192 - 1600000195
-#   1600000198 - 1600000205
-#   1600000248 - 1600000253
-#   1600000270 - 1600000283
-#   1600000319 - 1600000326
-#   1600000428 - 1600000431
-#   1600000888 - 1600000890 (CrazyHoneyBear-L)
-#
-#   
-###
-
 Modtools - Helper Website
 https://a1800.net/?aGAME=a117
 Modloder Reference
@@ -99,7 +77,7 @@ For Properties see properties-meta.xml from game.rda
 
 <!-- Add to Pools -->
 <Include File="pools/AssetList/AssetListPools.xml" />
-<Include File="pools/RewardPool/AllItems&Specialists.xml" />
+<Include File="pools/RewardPool/AllItemsSpecialists.xml" />
 
 <Include File="pools/RewardPool/Economy-C.xml" />
 <Include File="pools/RewardPool/Economy-E.xml" />
