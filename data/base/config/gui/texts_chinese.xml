@@ -31,7 +31,7 @@
     </ModOp>
   </Group>
   
-  <!-- Specialist Area-Forest-Ponies-C -->
+  <!-- Specialist Forest-Ponies-C -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
@@ -159,7 +159,7 @@
     </ModOp>
   </Group>
 
-  <!-- Specialist ReInput-FGlass-SiliziaRGlass-E -->
+  <!-- Specialist ReInput-FGlass-E -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
@@ -175,7 +175,7 @@
     </ModOp>
   </Group>
 
-  <!-- Specialist ReInput-Neck-SilberRGold-R -->
+  <!-- Specialist AddSilver-Iron-R -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
@@ -223,7 +223,7 @@
     </ModOp>
   </Group>
 
-  <!-- Specialist CrazyLatiumFisheries-L -->
+  <!-- Specialist CrazyLatiumFisher-L -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
@@ -580,7 +580,7 @@
     </ModOp>
   </Group>
 
-  <!-- Specialist ReInput-Cloth-WoolRFlax-R -->
+  <!-- Specialist ReInput-Cloth-R -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->

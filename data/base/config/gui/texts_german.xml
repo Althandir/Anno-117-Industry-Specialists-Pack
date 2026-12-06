@@ -24,7 +24,7 @@
       <LineId>1600000026</LineId>
     </Text>
 
-    <!-- Specialist Area-Forest-Ponies-C -->
+    <!-- Specialist Forest-Ponies-C -->
     <!-- Title -->
     <Text>
       <Text>Wilde Ponyjägerin</Text>
@@ -121,7 +121,7 @@
       <LineId>1600000123</LineId>
     </Text>
 
-    <!-- Specialist ReInput-FGlass-SiliziaRGlass-E -->
+    <!-- Specialist ReInput-FGlass-E -->
     <!-- Title -->
     <Text>
       <Text>Vitrearios, Der Glasmacher</Text>
@@ -133,15 +133,15 @@
       <LineId>1600000131</LineId>
     </Text>
 
-    <!-- Specialist ReInput-Neck-SilberRGold-R -->
+    <!-- Specialist AddSilver-Iron-R -->
     <!-- Title -->
     <Text>
-      <Text>Gaius Septicius, der Silberschmied</Text>
+      <Text>Gaius Septicius, Erzfilterer</Text>
       <LineId>1600000132</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Silver ist das neue Gold!&#xD;(Altdolphin-Industry-Pack)</Text>
+      <Text>"Nicht jedes Erz ist Eisen. Lasst uns genauer hinschauen..." &#xD;(Altdolphin-Industry-Pack)</Text>
       <LineId>1600000133</LineId>
     </Text>
 
@@ -169,7 +169,7 @@
       <LineId>1600000140</LineId>
     </Text>
 
-    <!-- Specialist CrazyLatiumFisheries-L -->
+    <!-- Specialist CrazyLatiumFisher-L -->
     <!-- Title -->
     <Text>
       <Text>Aquarius Crassicius, Verrückter Fischer</Text>
@@ -438,7 +438,7 @@
       <LineId>1600000326</LineId>
     </Text>
 
-    <!-- Specialist ReInput-Cloth-WoolRFlax-R -->
+    <!-- Specialist ReInput-Cloth-R -->
     <!-- Title -->
     <Text>
       <Text>Kritisierter Wollweber</Text>

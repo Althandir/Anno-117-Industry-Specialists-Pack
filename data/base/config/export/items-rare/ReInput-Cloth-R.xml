@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000428</GUID>
-            <Name>Specialist ReInput-Cloth-WoolRFlax-R</Name>
-            <IconFilename>data/base/graphics/icons/Indu-Pack/m_ReInput-Cloth-WoolRFlax-R.png</IconFilename>
+            <Name>Specialist ReInput-Cloth-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/ReInput-Cloth-R.png</IconFilename>
             <InfoDescription>1600000429</InfoDescription>
           </Standard>
           <Effect>
@@ -55,8 +55,8 @@
         <Values>
           <Standard>
             <GUID>1600000429</GUID>
-            <Name>Specialist ReInput-Cloth-WoolRFlax-R BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-Pack/m_ReInput-Cloth-WoolRFlax-R.png</IconFilename>
+            <Name>Specialist ReInput-Cloth-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/ReInput-Cloth-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000428</OasisId>

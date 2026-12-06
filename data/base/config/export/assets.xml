@@ -16,7 +16,7 @@ For Properties see properties-meta.xml from game.rda
 <!-- Common Specialists -->
 <Group>
     <Include File="items-common/AddSnails-Lotus-C.xml"/>
-    <Include File="items-common/Area-Forest-Ponies-C.xml" />
+    <Include File="items-common/Forest-Ponies-C.xml" />
     <Include File="items-common/Upkeep-Upholsterer-C.xml"/>
     <Include File="items-common/Area-Forestries-C.xml" />
 </Group>
@@ -35,8 +35,8 @@ For Properties see properties-meta.xml from game.rda
     <Include File="items-rare/Prod-Plantations-R.xml" />
     <Include File="items-rare/Prod-NFuel-FuelConsumer-R.xml" />
 
-    <Include File="items-rare/ReInput-Cloth-WoolRFlax-R.xml" />
-    <Include File="items-rare/ReInput-Neck-SilberRGold-R.xml" />
+    <Include File="items-rare/ReInput-Cloth-R.xml" />
+    <Include File="items-rare/AddSilver-Iron-R.xml" />
 </Group>
 
 <!-- Epic Specialists -->
@@ -67,13 +67,13 @@ For Properties see properties-meta.xml from game.rda
     <Include File="items-epic/Prod-Victuallers-E.xml" />
     <Include File="items-epic/Prod-Workshops-E.xml" />
 
-    <Include File="items-epic/ReInput-FGlass-SiliziaRGlass-E.xml" />
+    <Include File="items-epic/ReInput-FGlass-E.xml" />
 
 </Group>
 
 <!-- Legendary Specialists -->
 <Group>
-    <Include File="items-legendary/CrazyLatiumFisheries-L.xml" />
+    <Include File="items-legendary/CrazyLatiumFisher-L.xml" />
     <Include File="items-legendary/CrazyHoneyBear-L.xml" />
 </Group>
 
