@@ -1,0 +1,89 @@
+<ModOps>
+<!-- Item Definition GUID:1600001282 - 1600001283 | LineID:1600001282 - 1600001283 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001282</GUID>
+            <Name>Specialist AddGranite-Quar-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/AddGranite-Quar-R.png</IconFilename>
+            <InfoDescription>1600001283</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope> 
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001283</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>50608</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Economy</Niche> 
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
+            <BarkPool>80248</BarkPool> <!-- <GUID>80248</GUID> -->
+            <Rarity>Rare</Rarity> 
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001282</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingEffect Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+        <Asset>
+            <Template>BuildingBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>1600001283</GUID>
+                    <Name>Specialist AddGranite-Quar-R BuildingBuff</Name>
+                    <IconFilename>data/base/graphics/icons/Indu-Pack/AddGranite-Quar-R.png</IconFilename>
+                </Standard>
+                <Text>
+                    <OasisId>1600001282</OasisId>
+                </Text>
+                <Buff>
+                    <SourceCategory>Item</SourceCategory>
+                </Buff>
+                <FactoryUpgrade>
+                  <AdditionalOutput>
+                    <Item>
+                      <Product>31709</Product>
+                      <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_SlotBuildings_Cycle_Rare"/></AdditionalOutputCycle>
+                      <Amount><ModValue Insert="$AdditionalGoods_SlotBuildings_Amount_Rare"/></Amount>
+                    </Item>
+                  </AdditionalOutput>
+                </FactoryUpgrade>
+                <MaintenanceUpgrade>
+                  <MaintenanceFactorUpgrade>
+                    <Value><ModValue Insert="$AdditionalGoods_SlotBuildings_MaintenanceFactorUpgrade_Rare"/></Value>
+                    <Percental>1</Percental>
+                  </MaintenanceFactorUpgrade>
+                  <WorkforceMaintenanceFactorUpgrade>
+                    <Value><ModValue Insert="$AdditionalGoods_SlotBuildings_WorkforceFactorUpgrade_Rare"/></Value>
+                    <Percental>1</Percental>
+                  </WorkforceMaintenanceFactorUpgrade>
+                </MaintenanceUpgrade>
+            </Values>
+        </Asset>
+    </ModOp>
+    
+  </Group>
+
+</ModOps>

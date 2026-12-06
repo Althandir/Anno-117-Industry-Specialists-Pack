@@ -15,6 +15,7 @@ For Properties see properties-meta.xml from game.rda
     
 <!-- Common Specialists -->
 <Group>
+    <Include File="items-common/AddSnails-Lotus-C.xml"/>
     <Include File="items-common/Area-Forest-Ponies-C.xml" />
     <Include File="items-common/Upkeep-Upholsterer-C.xml"/>
     <Include File="items-common/Area-Forestries-C.xml" />
@@ -23,6 +24,7 @@ For Properties see properties-meta.xml from game.rda
 <!-- Rare Specialists -->
 <Group>
     <Include File="items-rare/AddClay-WaterSlots-R.xml"/>
+    <Include File="items-rare/AddGranite-Quar-R.xml"/>
     <Include File="items-rare/Module-Reed-R.xml" />
     <Include File="items-rare/AddSame-Area-HuntersEels-R.xml" />
 
@@ -93,6 +95,6 @@ For Properties see properties-meta.xml from game.rda
 <Include File="pools/Traders/pools-rare.xml" />
 <Include File="pools/Traders/pools-epic.xml" />
 <Include File="pools/Traders/pools-legendary.xml" />
-
+<Include File="pools/Traders/pools-dlc3.xml" />
 
 </ModOps>

@@ -12,7 +12,9 @@
         <Item>
             <Asset>1600000194</Asset>
         </Item>
-
+        <Item>
+            <Asset>1600001280</Asset>
+        </Item>
         <!-- Rare -->
         <Item>
             <Asset>1600000192</Asset>
@@ -44,7 +46,9 @@
         <Item>
             <Asset>1600000428</Asset>
         </Item>      
-
+        <Item>
+            <Asset>1600001282</Asset>
+        </Item>
         <!-- Epic -->
         <Item>
             <Asset>1600000002</Asset>

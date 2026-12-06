@@ -1,637 +1,508 @@
 <ModOps>
-  <!-- Specialist Prod-Extractors-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Vullius Brixantus, Ausgebildeter Extractor</Text>
-          <LineId>1600000002</LineId> <!-- <GUID>1600000002</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Beherrscht alle Grundlagen der Extraktion der Elemente. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000003</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist Area-Forestries-C -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Junger Baumpfleger</Text>
-          <LineId>1600000025</LineId> <!-- <GUID>1600000025</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Mag es, sich um Bäume zu kümmern. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000026</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist Area-Forest-Ponies-C -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Wilde Ponyjägerin</Text>
-          <LineId>1600000027</LineId> <!-- <GUID>1600000027</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Verhält sich wie ein wildes Pony. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000028</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
+  <ModOp Add="/TextExport/Texts">
+    <!-- Specialist Prod-Extractors-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Vullius Brixantus, Ausgebildeter Extractor</Text>
+      <LineId>1600000002</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Beherrscht alle Grundlagen der Extraktion der Elemente. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000003</LineId>
+    </Text>
 
-  <!-- Specialist AddMineral-QuarriesMines-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Marcus Speculator, Mineralienexperte</Text>
-          <LineId>1600000106</LineId> <!-- <GUID>1600000106</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Weiß wie man alle nötigen Mineralern findet. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000107</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Area-Forestries-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Junger Baumpfleger</Text>
+      <LineId>1600000025</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Mag es, sich um Bäume zu kümmern. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000026</LineId>
+    </Text>
 
-  <!-- Specialist Module-Farms-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Piso Agricola, Wächter des Landes</Text>
-          <LineId>1600000108</LineId> <!-- <GUID>1600000108</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Genießt das Landleben. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000109</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Area-Forest-Ponies-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Wilde Ponyjägerin</Text>
+      <LineId>1600000027</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Verhält sich wie ein wildes Pony. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000028</LineId>
+    </Text>
+
+
+    <!-- Specialist AddMineral-QuarriesMines-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Marcus Speculator, Mineralienexperte</Text>
+      <LineId>1600000106</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Weiß wie man alle nötigen Mineralern findet. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000107</LineId>
+    </Text>
+
+    <!-- Specialist Module-Farms-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Piso Agricola, Wächter des Landes</Text>
+      <LineId>1600000108</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Genießt das Landleben. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000109</LineId>
+    </Text>
 
     <!-- Specialist Module-Plantations-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Publius Arboreus, der Pflanzer für Generationen</Text>
-          <LineId>1600000110</LineId> <!-- <GUID>1600000110</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Erntet die Früchte einer Saat, die vor Generationen gelegt wurde. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000111</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Publius Arboreus, Pflanzer der Generationen</Text>
+      <LineId>1600000110</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Erntet die Früchte einer Saat, die vor Generationen gelegt wurde. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000111</LineId>
+    </Text>
 
-  <!-- Specialist Module-Pastures-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Junia Pascua, Tierpflegerin</Text>
-          <LineId>1600000112</LineId> <!-- <GUID>1600000112</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Die beste Tierpflegerin, den sich jedes Tier nur wünschen kann. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000113</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Module-Pastures-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Junia Pascua, Tierpflegerin</Text>
+      <LineId>1600000112</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Die beste Tierpflegerin, den sich jedes Tier nur wünschen kann. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000113</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Upholsterers-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Lucius Textor, der Textilhandwerker</Text>
-          <LineId>1600000118</LineId> <!-- <GUID>1600000118</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat immer alle Arten von Stoffen auf Lager. &#xD;Hinweis: Polsterer = Handwerksstube</Text>
-          <LineId>1600000119</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Upholsterers-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lucius Textor, Textilhandwerker</Text>
+      <LineId>1600000118</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat immer alle Arten von Stoffen auf Lager. &#xD;Hinweis: Polsterer = Handwerksstube</Text>
+      <LineId>1600000119</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Victuallers-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Cornelia Fusilla, Flüssigkeitskünstlerin</Text>
-          <LineId>1600000120</LineId> <!-- <GUID>1600000120</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Weiß, wie man mit Flüssigkeiten und Gefäßen umgeht. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000121</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Victuallers-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Cornelia Fusilla, Flüssigkeitskünstlerin</Text>
+      <LineId>1600000120</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Weiß, wie man mit Flüssigkeiten und Gefäßen umgeht. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000121</LineId>
+    </Text>
 
-  <!-- Specialist AddSilver-Mines-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Decimus Argentarius, Erfahrener Silbergeologe</Text>
-          <LineId>1600000122</LineId> <!-- <GUID>1600000122</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat ein Händchen für Silbervorkommen. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000123</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddSilver-Mines-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Decimus Argentarius, Erfahrener Silbergeologe</Text>
+      <LineId>1600000122</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat ein Händchen für Silbervorkommen. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000123</LineId>
+    </Text>
 
-  <!-- Specialist ReInput-FGlass-SiliziaRGlass-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Vitrearios, Der Glasmacher</Text>
-          <LineId>1600000130</LineId> <!-- <GUID>1600000130</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Brennt das Glas direkt vor deinen Augen in Form. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000131</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist ReInput-FGlass-SiliziaRGlass-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Vitrearios, Der Glasmacher</Text>
+      <LineId>1600000130</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Brennt das Glas direkt vor deinen Augen in Form. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000131</LineId>
+    </Text>
 
-  <!-- Specialist ReInput-Neck-SilberRGold-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Gaius Septicius, der Silberschmied</Text>
-          <LineId>1600000132</LineId> <!-- <GUID>1600000132</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Silver ist das neue Gold!&#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000133</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist ReInput-Neck-SilberRGold-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Gaius Septicius, der Silberschmied</Text>
+      <LineId>1600000132</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Silver ist das neue Gold!&#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000133</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Gatherers-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Felix Selectorius, von Glück verfolgter Sammler</Text>
-          <LineId>1600000137</LineId> <!-- <GUID>1600000137</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat immer das richtige Händchen beim Sammeln. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000138</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Gatherers-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Felix Selectorius, von Glück verfolgter Sammler</Text>
+      <LineId>1600000137</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat immer das richtige Händchen beim Sammeln. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000138</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Workshops-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Apprilia, Frühe Ingenieurin</Text>
-          <LineId>1600000139</LineId> <!-- <GUID>1600000139</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Träumt von einem Zeitalter der Maschinen und des Dampfes. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000140</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Workshops-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Apprilia, Frühe Ingenieurin</Text>
+      <LineId>1600000139</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Träumt von einem Zeitalter der Maschinen und des Dampfes. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000140</LineId>
+    </Text>
 
-  <!-- Specialist CrazyLatiumFisheries-L -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Aquarius Crassicius, Verrückter Fischer</Text>
-          <LineId>1600000152</LineId> <!-- <GUID>1600000152</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hofft mit überdimensionierten Netzen sich eine Meerjungfrau angeln zu können. Stattdessen findet er Sandalen... und manchmal ein verirrtes Schaf.&#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000153</LineId> 
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Verschwendet zu viele Seile für seinen Traum. (3x Seilmacher auf Insel - nur in Latium gültig)</Text>
-          <LineId>1600000561</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist CrazyLatiumFisheries-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Aquarius Crassicius, Verrückter Fischer</Text>
+      <LineId>1600000152</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hofft mit überdimensionierten Netzen sich eine Meerjungfrau angeln zu können. Stattdessen findet er Sandalen... und manchmal ein verirrtes Schaf.&#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000153</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Verschwendet zu viele Seile für seinen Traum. (3x Seilmacher auf Insel - nur in Latium gültig)</Text>
+      <LineId>1600000561</LineId>
+    </Text>
 
-  <!-- Specialist AddSame-Area-HuntersEels-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Silvius Vercannos, Erfahrener Jäger</Text>
-          <LineId>1600000154</LineId> <!-- <GUID>1600000154</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Er ist ein so großartiger Jäger, er könnte sogar mystische Kreaturen fangen. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000155</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddSame-Area-HuntersEels-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Silvius Vercannos, Erfahrener Jäger</Text>
+      <LineId>1600000154</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Er ist ein so großartiger Jäger, er könnte sogar mystische Kreaturen fangen. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000155</LineId>
+    </Text>
 
-  <!-- Specialist AddClay-WaterSlots-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Tongräber</Text>
-          <LineId>1600000192</LineId> <!-- <GUID>1600000192</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat sich den Kindheitsspaß vom Graben im Lehn erhalten. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000193</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddClay-WaterSlots-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Tongräber</Text>
+      <LineId>1600000192</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat sich den Kindheitsspaß vom Graben im Lehn erhalten. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000193</LineId>
+    </Text>
 
-  <!-- Specialist Upkeep-Upholsterer-C -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Polsterer-Ausbilderin</Text>
-          <LineId>1600000194</LineId> <!-- <GUID>1600000194</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Vermittelt den Umgang mit Nadelwerkzeugen, um Arbeitsausfälle zu vermeiden. &#xD;Hinweis: Polsterer = Handwerksstube</Text>
-          <LineId>1600000195</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Upkeep-Upholsterer-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Polsterer-Ausbilderin</Text>
+      <LineId>1600000194</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Vermittelt den Umgang mit Nadelwerkzeugen, um Arbeitsausfälle zu vermeiden. &#xD;Hinweis: Polsterer = Handwerksstube</Text>
+      <LineId>1600000195</LineId>
+    </Text>
 
-  <!-- Specialist Module-Reed-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Schlammbedeckte Schilfzüchterin</Text>
-          <LineId>1600000198</LineId> <!-- <GUID>1600000198</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>"Huh? Was macht ihr hier in meinem Sumpf?!"&#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000199</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Module-Reed-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Schlammbedeckte Schilfzüchterin</Text>
+      <LineId>1600000198</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Huh? Was macht ihr hier in meinem Sumpf?!"&#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000199</LineId>
+    </Text>
 
-  <!-- Specialist AddSame-Area-HuntersEels-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Eifrige Jägerin</Text>
-          <LineId>1600000200</LineId> <!-- <GUID>1600000200</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Sehnt sich nach der Jagd. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000201</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddSame-Area-HuntersEels-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Eifrige Jägerin</Text>
+      <LineId>1600000200</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Sehnt sich nach der Jagd. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000201</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Coastal-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Strandarbeiterin</Text>
-          <LineId>1600000202</LineId> <!-- <GUID>1600000202</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Könnte die ganze Zeit am Strand arbeiten. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000203</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Coastal-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Strandarbeiterin</Text>
+      <LineId>1600000202</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Könnte die ganze Zeit am Strand arbeiten. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000203</LineId>
+    </Text>
 
-  <!-- Specialist Prod-NFuel-FuelConsumer-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Chronischer Heizer</Text>
-          <LineId>1600000204</LineId> <!-- <GUID>1600000204</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>"Backen lässt es doch besser schmecken, warum sollte das nicht auch bei anderen Dingen funktionieren?"&#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000205</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-NFuel-FuelConsumer-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Chronischer Heizer</Text>
+      <LineId>1600000204</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Backen lässt es doch besser schmecken, warum sollte das nicht auch bei anderen Dingen funktionieren?"&#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000205</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Kitchens-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Julia Culinaria</Text>
-          <LineId>1600000248</LineId> <!-- <GUID>1600000248</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>"Zeigt mir die Küche und ich zaubere euch Köstlichkeiten schneller als ihr blinzeln könnt."&#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000249</LineId> 
-      </Text>
-    </ModOp>
-  </Group>  
+    <!-- Specialist Prod-Kitchens-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Julia Culinaria</Text>
+      <LineId>1600000248</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Zeigt mir die Küche und ich zaubere euch Köstlichkeiten schneller als ihr blinzeln könnt."&#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000249</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Dressers-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Bennicus Sartor Steckus, Geschickt mit der Nadel</Text>
-          <LineId>1600000250</LineId> <!-- <GUID>1600000250</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>"Kleider machen Leute! Man kann nie genug Kleider haben."&#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000251</LineId> 
-      </Text>
-    </ModOp>
-  </Group>  
+    <!-- Specialist Prod-Dressers-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Bennicus Sartor Steckus, Geschickt mit der Nadel</Text>
+      <LineId>1600000250</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Kleider machen Leute! Man kann nie genug Kleider haben."&#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000251</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Artisans-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Junia Daedala, Meisterverziererin</Text>
-          <LineId>1600000252</LineId> <!-- <GUID>1600000252</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Durch ihre Handwerkskünste zeigt Sie der Welt ihre eigene Schönheit. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000253</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist Prod-Forestries-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Ambitionierter Förster</Text>
-          <LineId>1600000270</LineId> <!-- <GUID>1600000270</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Bäume nutzbar machen ist seine Berufung. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000271</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Artisans-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Junia Daedala, Meisterverziererin</Text>
+      <LineId>1600000252</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Durch ihre Handwerkskünste zeigt Sie der Welt ihre eigene Schönheit. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000253</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Farms-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Ruhiger Farmer</Text>
-          <LineId>1600000272</LineId> <!-- <GUID>1600000272</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Gedanklich immer bei seinen Feldern. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000273</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Forestries-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Ambitionierter Förster</Text>
+      <LineId>1600000270</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bäume nutzbar machen ist seine Berufung. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000271</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Pastures-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Umsichtiger Viehzüchter</Text>
-          <LineId>1600000274</LineId> <!-- <GUID>1600000274</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Achtet darauf das jedes Vieh seinen Betrag leistet. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000275</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Farms-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Ruhiger Farmer</Text>
+      <LineId>1600000272</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Gedanklich immer bei seinen Feldern. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000273</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Plantations-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Glückliche Plantagenhelferin</Text>
-          <LineId>1600000276</LineId> <!-- <GUID>1600000276</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>"Man braucht nicht viel Abwechslung um Glücklich zu werden."&#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000277</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Pastures-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Umsichtiger Viehzüchter</Text>
+      <LineId>1600000274</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Achtet darauf das jedes Vieh seinen Betrag leistet. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000275</LineId>
+    </Text>
 
-  <!-- Specialist AddCockles-RCSeashell-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Morigenos Conchylius, Nobler Muschelfischer</Text>
-          <LineId>1600000278</LineId> <!-- <GUID>1600000278</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>In seiner Nähe hört immer leise das Meer rauschen. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000279</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Plantations-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Glückliche Plantagenhelferin</Text>
+      <LineId>1600000276</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Man braucht nicht viel Abwechslung um Glücklich zu werden."&#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000277</LineId>
+    </Text>
 
-  <!-- Specialist AddCopper-Mines-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Copervicos, der erste Felsgeborene</Text>
-          <LineId>1600000280</LineId> <!-- <GUID>1600000280</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat wie sein Bruder Stannos ein Gespür für Kupfervorkommen. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000281</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddCockles-RCSeashell-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Morigenos Conchylius, Nobler Muschelfischer</Text>
+      <LineId>1600000278</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>In seiner Nähe hört immer leise das Meer rauschen. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000279</LineId>
+    </Text>
 
-  <!-- Specialist AddTin-Mines-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Stannos, der zweite Felsgeborene</Text>
-          <LineId>1600000282</LineId> <!-- <GUID>1600000282</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat wie sein Bruder Copervicos ein Gespür für Zinnvorkommen. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000283</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddCopper-Mines-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Copervicos, der erste Felsgeborene</Text>
+      <LineId>1600000280</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat wie sein Bruder Stannos ein Gespür für Kupfervorkommen. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000281</LineId>
+    </Text>
 
-  <!-- Specialist AddMarble-Quarries-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Lucia Marmoria, Marmor Geologin</Text>
-          <LineId>1600000319</LineId> <!-- <GUID>1600000319</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Nesitzt einen sechsten Sinn für Marmor. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000320</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-    
-  <!-- Specialist Module-Sandarak-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Aurelia Sandaracina Furiosa</Text>
-          <LineId>1600000321</LineId> <!-- <GUID>1600000321</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Wird wütend, wenn die Sandarak-Bäume nicht perfekt in Form sind. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000322</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddTin-Mines-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Stannos, der zweite Felsgeborene</Text>
+      <LineId>1600000282</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat wie sein Bruder Copervicos ein Gespür für Zinnvorkommen. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000283</LineId>
+    </Text>
 
-  <!-- Specialist Prod-PitsQuarries-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Cassia Ferrata, Grubenvorarbeiterin</Text>
-          <LineId>1600000323</LineId> <!-- <GUID>1600000323</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Lässt die Erde allein durch ihre Anwesenheit erzittern. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000324</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist AddMarble-Quarries-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lucia Marmoria, Marmor Geologin</Text>
+      <LineId>1600000319</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Nesitzt einen sechsten Sinn für Marmor. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000320</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Fisheries-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Lucius Amnius Piscator, Sprechender Fischer</Text>
-          <LineId>1600000325</LineId> <!-- <GUID>1600000325</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Kann mit den Fischen sprechen. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000326</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Module-Sandarak-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Aurelia Sandaracina Furiosa</Text>
+      <LineId>1600000321</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Wird wütend, wenn die Sandarak-Bäume nicht perfekt in Form sind. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000322</LineId>
+    </Text>
 
-  <!-- Specialist ReInput-Cloth-WoolRFlax-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Kritisierter Wollweber</Text>
-          <LineId>1600000428</LineId> <!-- <GUID>1600000428</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>"Jetzt habt euch nicht so. Wolle kann mit der richtigen Verarbeitung auch gut als Stoff herhalten." &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000429</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-PitsQuarries-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Cassia Ferrata, Grubenvorarbeiterin</Text>
+      <LineId>1600000323</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Lässt die Erde allein durch ihre Anwesenheit erzittern. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000324</LineId>
+    </Text>
 
-  <!-- Specialist Prod-Refineries-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Mathairne Ní Ádhmaid, Materialexpertin</Text>
-          <LineId>1600000430</LineId> <!-- <GUID>1600000430</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Stellt dir jedes Material zum Bau deiner Städte zur Verfügung. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000431</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist Prod-Fisheries-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lucius Amnius Piscator, Sprechender Fischer</Text>
+      <LineId>1600000325</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Kann mit den Fischen sprechen. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000326</LineId>
+    </Text>
 
-  <!-- Specialist CrazyHoneyBear-L -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Zahme honigliebende Bärin</Text>
-          <LineId>1600000888</LineId> <!-- <GUID>1600000888</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Diese Bärin wurde von einer berühmten römischen Imkerfamilie aufgezogen. Das erklärt ihr freundliches Verhalten gegenüber römisch gekleideten Menschen. &#xD;(Altdolphin-Industry-Pack)</Text>
-          <LineId>1600000889</LineId> 
-      </Text>
-      <!-- Boosted Description -->
-      <Text>
-          <Text>Liebt es, in der Nähe von großen Bienenwiesen zu leben. (7x Imker auf Insel)</Text>
-          <LineId>1600000890</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist ReInput-Cloth-WoolRFlax-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Kritisierter Wollweber</Text>
+      <LineId>1600000428</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Jetzt habt euch nicht so. Wolle kann mit der richtigen Verarbeitung auch gut als Stoff herhalten." &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000429</LineId>
+    </Text>
 
+    <!-- Specialist Prod-Refineries-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Mathairne Ní Ádhmaid, Materialexpertin</Text>
+      <LineId>1600000430</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Stellt dir jedes Material zum Bau deiner Städte zur Verfügung. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000431</LineId>
+    </Text>
+
+    <!-- Specialist CrazyHoneyBear-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Zahme honigliebende Bärin</Text>
+      <LineId>1600000888</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Diese Bärin wurde von einer berühmten römischen Imkerfamilie aufgezogen. Das erklärt ihr freundliches Verhalten gegenüber römisch gekleideten Menschen. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600000889</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>Liebt es, in der Nähe von großen Bienenwiesen zu leben. (7x Imker auf Insel)</Text>
+      <LineId>1600000890</LineId>
+    </Text>
+
+    <!-- Specialist AddSnails-Lotus-C -->
+    <!-- Title -->
+    <Text>
+      <Text>AddSnails-Lotus-C</Text>
+      <LineId>1600001280</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Is especially slow today. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600001281</LineId>
+    </Text>
+
+    <!-- Specialist AddGranite-Quar-R -->
+    <!-- Title -->
+    <Text>
+      <Text>AddGranite-Quar-R</Text>
+      <LineId>1600001282</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Placeholder &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600001283</LineId>
+    </Text>
+
+  </ModOp>
 </ModOps>
+
