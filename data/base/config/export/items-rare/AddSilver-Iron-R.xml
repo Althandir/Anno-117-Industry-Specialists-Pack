@@ -1,0 +1,95 @@
+<ModOps>
+  <!-- Item Definition GUID:1600000132 - 1600000133 | LineID:1600000132 - 1600000133 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000132</GUID>
+            <Name>Specialist AddSilver-Iron-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/AddSilver-Iron-R.png</IconFilename>
+            <InfoDescription>1600000133</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000133</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>71987</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Economy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
+            <BarkPool>83294</BarkPool> <!-- <GUID>83294</GUID> -->
+            <Rarity>Rare</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000132</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingEffect Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000133</GUID>
+            <Name>Specialist AddSilver-Iron-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/AddSilver-Iron-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000132</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <ProductivityUpgrade>
+              <Value>-15</Value>
+              <Percental>1</Percental>
+            </ProductivityUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>2129</Product>
+                <AdditionalOutputCycle>5</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+          <MaintenanceUpgrade>
+            <MaintenanceFactorUpgrade>
+              <Value>50</Value>
+              <Percental>1</Percental>
+            </MaintenanceFactorUpgrade>
+            <WorkforceMaintenanceFactorUpgrade>
+              <Value>25</Value>
+              <Percental>1</Percental>
+            </WorkforceMaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+
+</ModOps>
+
+

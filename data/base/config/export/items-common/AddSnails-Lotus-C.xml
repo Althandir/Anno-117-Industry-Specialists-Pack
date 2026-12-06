@@ -1,0 +1,94 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001280 - 1600001281 | LineID:1600001280 - 1600001281 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001280</GUID>
+            <Name>Specialist AddSnails-Lotus-C</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/AddSnails-Lotus-C.png</IconFilename>
+            <InfoDescription>1600001281</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001281</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>152107</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Economy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
+            <BarkPool>0</BarkPool>
+            <Rarity>Common</Rarity>
+            <Origin>DLC03</Origin>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001280</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingEffect Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001281</GUID>
+            <Name>Specialist AddSnails-Lotus-C BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/AddSnails-Lotus-C.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001280</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>3158</Product>
+                <AdditionalOutputCycle>1</AdditionalOutputCycle>
+                <Amount>3</Amount>
+              </Item>
+            </AdditionalOutput>
+            <ProductivityUpgrade>
+              <Value>-50</Value>
+              <Percental>1</Percental>
+            </ProductivityUpgrade>
+          </FactoryUpgrade>
+          <MaintenanceUpgrade>
+            <MaintenanceFactorUpgrade>
+              <Value>300</Value>
+              <Percental>1</Percental>
+            </MaintenanceFactorUpgrade>
+            <WorkforceMaintenanceFactorUpgrade>
+              <Value>50</Value>
+              <Percental>1</Percental>
+            </WorkforceMaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+
+</ModOps>

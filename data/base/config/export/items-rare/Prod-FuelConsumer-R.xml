@@ -1,27 +1,27 @@
 <ModOps>
-<!-- Item Definition GUID:1600000132 - 1600000133 | LineID:1600000132 - 1600000133 -->
+<!-- Item Definition GUID:1600000204 - 1600000205 | LineID:1600000204 - 1600000205 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600000132</GUID>
-            <Name>Specialist ReInput-Neck-SilberRGold-R</Name>
-            <IconFilename>data/base/graphics/icons/Indu-Pack/c_m_ReInput-Neck-SilberRGold-R.png</IconFilename>
-            <InfoDescription>1600000133</InfoDescription>
+            <GUID>1600000204</GUID>
+            <Name>Specialist Prod-FuelConsumer-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/Prod-FuelConsumer-R.png</IconFilename>
+            <InfoDescription>1600000205</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope> 
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000133</GUID>
+                <GUID>1600000205</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>3192</GUID>
+                <GUID>71197</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -29,14 +29,14 @@
           <Item>
             <Niche>Economy</Niche> 
             <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
-            <BarkPool>83294</BarkPool> <!-- <GUID>83294</GUID> -->
+            <BarkPool>80246</BarkPool> <!-- <GUID>80246</GUID> -->
             <Rarity>Rare</Rarity> 
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000132</OasisId>
+            <OasisId>1600000204</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -51,33 +51,32 @@
             <Template>BuildingBuff</Template>
             <Values>
                 <Standard>
-                    <GUID>1600000133</GUID>
-                    <Name>Specialist ReInput-Neck-SilberRGold-R BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/c_m_ReInput-Neck-SilberRGold-R.png</IconFilename>
+                    <GUID>1600000205</GUID>
+                    <Name>Specialist Prod-FuelConsumer-R BuildingBuff</Name>
+                    <IconFilename>data/base/graphics/icons/Indu-Pack/Prod-FuelConsumer-R.png</IconFilename>
                 </Standard>
                 <Text>
-                    <OasisId>1600000132</OasisId>
+                    <OasisId>1600000204</OasisId>
                 </Text>
                 <BuildingUpgrade>
                   <AdditionalAttributes>
-                    <Prestige>
+                    <FireSafety>
                       <AmountOrPercent>
-                        <Value>-2</Value>
+                        <Value><ModValue Insert="$Productivity_Rare*-0.25"/></Value>
                         <Percental>0</Percental>
                       </AmountOrPercent>
-                    </Prestige>
+                    </FireSafety>
                   </AdditionalAttributes>
                 </BuildingUpgrade>
                 <Buff>
                     <SourceCategory>Item</SourceCategory>
                 </Buff>
                 <FactoryUpgrade>
-                  <ReplaceInputs>
-                    <Item>
-                      <OldInput>31698</OldInput>
-                      <NewInput>2129</NewInput>
-                    </Item>
-                  </ReplaceInputs>
+                  <ProductivityUpgrade>
+                    <Value><ModValue Insert="$Productivity_Rare*1.5"/></Value>
+                    <Percental>1</Percental>
+			            </ProductivityUpgrade>
+                  <FuelDurationPercent><ModValue Insert="$Productivity_Rare*-1.5"/></FuelDurationPercent>
                 </FactoryUpgrade>
             </Values>
         </Asset>

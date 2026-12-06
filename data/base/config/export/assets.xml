@@ -15,7 +15,8 @@ For Properties see properties-meta.xml from game.rda
     
 <!-- Common Specialists -->
 <Group>
-    <Include File="items-common/Area-Forest-Ponies-C.xml" />
+    <Include File="items-common/AddSnails-Lotus-C.xml"/>
+    <Include File="items-common/Forest-Ponies-C.xml" />
     <Include File="items-common/Upkeep-Upholsterer-C.xml"/>
     <Include File="items-common/Area-Forestries-C.xml" />
 </Group>
@@ -23,18 +24,22 @@ For Properties see properties-meta.xml from game.rda
 <!-- Rare Specialists -->
 <Group>
     <Include File="items-rare/AddClay-WaterSlots-R.xml"/>
-    <Include File="items-rare/Module-Reed-R.xml" />
+    <Include File="items-rare/AddGranite-Quar-R.xml"/>
     <Include File="items-rare/AddSame-Area-HuntersEels-R.xml" />
+    <Include File="items-rare/AddSilver-Iron-R.xml" />    
+    <Include File="items-rare/AddTongues-Hippo-R.xml" />
+
+    <Include File="items-rare/Module-Reed-R.xml" />
 
     <Include File="items-rare/Prod-Coastal-R.xml" />
     <Include File="items-rare/Prod-Farms-R.xml" />
     <Include File="items-rare/Prod-Forestries-R.xml" />
     <Include File="items-rare/Prod-Pastures-R.xml" />
     <Include File="items-rare/Prod-Plantations-R.xml" />
-    <Include File="items-rare/Prod-NFuel-FuelConsumer-R.xml" />
+    <Include File="items-rare/Prod-FuelConsumer-R.xml" />
 
-    <Include File="items-rare/ReInput-Cloth-WoolRFlax-R.xml" />
-    <Include File="items-rare/ReInput-Neck-SilberRGold-R.xml" />
+    <Include File="items-rare/ReInput-Cloth-R.xml" />
+
 </Group>
 
 <!-- Epic Specialists -->
@@ -65,14 +70,15 @@ For Properties see properties-meta.xml from game.rda
     <Include File="items-epic/Prod-Victuallers-E.xml" />
     <Include File="items-epic/Prod-Workshops-E.xml" />
 
-    <Include File="items-epic/ReInput-FGlass-SiliziaRGlass-E.xml" />
+    <Include File="items-epic/ReInput-FGlass-E.xml" />
 
 </Group>
 
 <!-- Legendary Specialists -->
 <Group>
-    <Include File="items-legendary/CrazyLatiumFisheries-L.xml" />
+    <Include File="items-legendary/CrazyLatiumFisher-L.xml" />
     <Include File="items-legendary/CrazyHoneyBear-L.xml" />
+    <Include File="items-legendary/CrazyEgyptGoldore-L.xml" />
 </Group>
 
 <!-- Add to Pools -->
@@ -93,6 +99,6 @@ For Properties see properties-meta.xml from game.rda
 <Include File="pools/Traders/pools-rare.xml" />
 <Include File="pools/Traders/pools-epic.xml" />
 <Include File="pools/Traders/pools-legendary.xml" />
-
+<Include File="pools/Traders/pools-dlc3.xml" />
 
 </ModOps>

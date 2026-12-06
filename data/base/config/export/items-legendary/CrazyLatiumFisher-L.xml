@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000152</GUID>
-            <Name>Specialist CrazyLatiumFisheries-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-Pack/c_m_crazyfisherman-L.png</IconFilename>
+            <Name>Specialist CrazyLatiumFisher-L</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyLatiumFisher-L.png</IconFilename>
             <InfoDescription>1600000153</InfoDescription>
           </Standard>
           <Effect>
@@ -107,8 +107,8 @@
             <Values>
                 <Standard>
                     <GUID>1600000153</GUID>
-                    <Name>Specialist CrazyLatiumFisheries-L BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/c_m_crazyfisherman-L.png</IconFilename>
+                    <Name>Specialist CrazyLatiumFisher-L BuildingBuff</Name>
+                    <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyLatiumFisher-L.png</IconFilename>
                 </Standard>
                 <Text>
                     <OasisId>1600000152</OasisId>
@@ -151,8 +151,8 @@
             <Values>
                 <Standard>
                     <GUID>1600000561</GUID>
-                    <Name>Specialist CrazyLatiumFisheries-L BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/c_m_crazyfisherman-L.png</IconFilename>
+                    <Name>Specialist CrazyLatiumFisher-L BuildingBuff</Name>
+                    <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyLatiumFisher-L.png</IconFilename>
                 </Standard>
                 <Text>
                     <OasisId>1600000152</OasisId>
