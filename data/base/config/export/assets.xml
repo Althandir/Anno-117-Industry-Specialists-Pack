@@ -25,18 +25,21 @@ For Properties see properties-meta.xml from game.rda
 <Group>
     <Include File="items-rare/AddClay-WaterSlots-R.xml"/>
     <Include File="items-rare/AddGranite-Quar-R.xml"/>
-    <Include File="items-rare/Module-Reed-R.xml" />
     <Include File="items-rare/AddSame-Area-HuntersEels-R.xml" />
+    <Include File="items-rare/AddSilver-Iron-R.xml" />    
+    <Include File="items-rare/AddTongues-Hippo-R.xml" />
+
+    <Include File="items-rare/Module-Reed-R.xml" />
 
     <Include File="items-rare/Prod-Coastal-R.xml" />
     <Include File="items-rare/Prod-Farms-R.xml" />
     <Include File="items-rare/Prod-Forestries-R.xml" />
     <Include File="items-rare/Prod-Pastures-R.xml" />
     <Include File="items-rare/Prod-Plantations-R.xml" />
-    <Include File="items-rare/Prod-NFuel-FuelConsumer-R.xml" />
+    <Include File="items-rare/Prod-FuelConsumer-R.xml" />
 
     <Include File="items-rare/ReInput-Cloth-R.xml" />
-    <Include File="items-rare/AddSilver-Iron-R.xml" />
+
 </Group>
 
 <!-- Epic Specialists -->

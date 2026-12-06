@@ -258,7 +258,7 @@
       <LineId>1600000203</LineId>
     </Text>
 
-    <!-- Specialist Prod-NFuel-FuelConsumer-R -->
+    <!-- Specialist Prod-FuelConsumer-R -->
     <!-- Title -->
     <Text>
       <Text>Chronischer Heizer</Text>
@@ -503,6 +503,17 @@
       <LineId>1600001283</LineId>
     </Text>
 
+    <!-- Specialist AddTongues-Hippo-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Flusspferd-Zungen-Jäger</Text>
+      <LineId>1600001284</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Zielt auf die Zunge. &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600001285</LineId>
+    </Text>
   </ModOp>
 </ModOps>
 
