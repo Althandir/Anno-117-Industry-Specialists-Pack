@@ -26,7 +26,10 @@
 
   <!-- RewardPool Legendary -->
   <ModOp Type="add" GUID="174424,174401,174409" Path="/Values/RewardPool/ItemsPool">
-
+    <Item>
+      <ItemLink>1600001286</ItemLink>
+    </Item>
   </ModOp>
 
 </ModOps>
+

@@ -513,5 +513,22 @@
       <Text>Aims for the tongue. &#xD;(Altdolphin-Industry-Pack)</Text>
       <LineId>1600001285</LineId>
     </Text>
+
+    <!-- Specialist CrazyEgyptGoldore-L -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Crazy Golddigger</Text>
+      <LineId>1600001286</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Dig deeper! Dig more! The gold has to be somewhere here! Why would the desert be colored the same as gold?!" &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600001287</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>In need of wisdom. Or intelligence... whatever helps him. (Patron on Island is Thoth)</Text>
+      <LineId>1600001288</LineId>
+    </Text>
   </ModOp>
 </ModOps>

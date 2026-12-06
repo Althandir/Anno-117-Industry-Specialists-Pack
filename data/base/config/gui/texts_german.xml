@@ -507,13 +507,31 @@
     <!-- Title -->
     <Text>
       <Text>Flusspferd-Zungen-Jäger</Text>
-      <LineId>1600001284</LineId> 
+      <LineId>1600001284</LineId>
     </Text>
     <!-- Description -->
     <Text>
       <Text>Zielt auf die Zunge. &#xD;(Altdolphin-Industry-Pack)</Text>
       <LineId>1600001285</LineId>
     </Text>
+
+    <!-- Specialist CrazyEgyptGoldore-L -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Verrückter Goldgräber</Text>
+      <LineId>1600001286</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Grabt tiefer! Grabt mehr! Das Gold muss hier irgendwo sein! Warum sonst würde die Wüste in den selben Farben erstrahlen?!" &#xD;(Altdolphin-Industry-Pack)</Text>
+      <LineId>1600001287</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>Braucht dringend Weisheit. Oder Intelligenz... was auch immer ihm eher hilft. (Patron auf Insel ist Thoth)</Text>
+      <LineId>1600001288</LineId>
+    </Text>
   </ModOp>
 </ModOps>
+
 

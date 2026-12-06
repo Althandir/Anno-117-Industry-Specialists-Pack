@@ -78,6 +78,7 @@ For Properties see properties-meta.xml from game.rda
 <Group>
     <Include File="items-legendary/CrazyLatiumFisher-L.xml" />
     <Include File="items-legendary/CrazyHoneyBear-L.xml" />
+    <Include File="items-legendary/CrazyEgyptGoldore-L.xml" />
 </Group>
 
 <!-- Add to Pools -->
