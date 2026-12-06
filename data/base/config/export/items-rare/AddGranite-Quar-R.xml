@@ -29,7 +29,7 @@
           <Item>
             <Niche>Economy</Niche> 
             <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
-            <BarkPool>80248</BarkPool> <!-- <GUID>80248</GUID> -->
+            <BarkPool>83337</BarkPool> 
             <Rarity>Rare</Rarity> 
           </Item>
           <Locked>
