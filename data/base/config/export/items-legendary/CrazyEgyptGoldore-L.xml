@@ -137,7 +137,7 @@
       <Template>BuildingBuff</Template>
       <Values>
         <Standard>
-          <GUID>1600001287</GUID>
+          <GUID>1600001288</GUID>
           <Name>Specialist CrazyEgyptGoldore-L Boosted BuildingBuff</Name>
           <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyEgyptGoldore-L.png</IconFilename>
         </Standard>
