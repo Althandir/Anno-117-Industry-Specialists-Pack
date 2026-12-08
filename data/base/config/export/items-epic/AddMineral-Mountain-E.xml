@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000106</GUID>
-            <Name>Specialist AddMineral-QuarriesMines-E</Name>
-            <IconFilename>data/base/graphics/icons/Indu-Pack/r_m_mineraldigger.png</IconFilename>
+            <Name>Specialist AddMineral-Mountain-E</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/AddMineral-Mountain-E.png</IconFilename>
             <InfoDescription>1600000107</InfoDescription>
           </Standard>
           <Effect>
@@ -55,8 +55,8 @@
             <Values>
                 <Standard>
                     <GUID>1600000107</GUID>
-                    <Name>Specialist AddMineral-QuarriesMines-E BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/r_m_mineraldigger.png</IconFilename>
+                    <Name>Specialist AddMineral-Mountain-E BuildingBuff</Name>
+                    <IconFilename>data/base/graphics/icons/Indu-Pack/AddMineral-Mountain-E.png</IconFilename>
                 </Standard>
                 <Text>
                     <OasisId>1600000106</OasisId>

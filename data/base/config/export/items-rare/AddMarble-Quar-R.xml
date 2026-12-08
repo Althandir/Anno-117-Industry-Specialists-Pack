@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000319</GUID>
-            <Name>Specialist AddMarble-Quarries-E</Name>
-            <IconFilename>data/base/graphics/icons/Indu-Pack/r_f_AddMarble-Quarries-E.png</IconFilename>
+            <Name>Specialist AddMarble-Quar-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/AddMarble-Quar-R.png</IconFilename>
             <InfoDescription>1600000320</InfoDescription>
           </Standard>
           <Effect>
@@ -28,9 +28,9 @@
           </Effect>
           <Item>
             <Niche>Economy</Niche> 
-            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
             <BarkPool>83337</BarkPool> <!-- <GUID>83337</GUID> -->
-            <Rarity>Epic</Rarity> 
+            <Rarity>Rare</Rarity> 
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -52,8 +52,8 @@
             <Values>
                 <Standard>
                     <GUID>1600000320</GUID>
-                    <Name>Specialist AddMarble-Quarries-E BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/r_f_AddMarble-Quarries-E.png</IconFilename>
+                    <Name>Specialist AddMarble-Quar-R BuildingBuff</Name>
+                    <IconFilename>data/base/graphics/icons/Indu-Pack/AddMarble-Quar-R.png</IconFilename>
                 </Standard>
                 <Text>
                     <OasisId>1600000319</OasisId>
@@ -65,18 +65,18 @@
                   <AdditionalOutput>
                     <Item>
                       <Product>2084</Product>
-                      <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_SlotBuildings_Cycle_Epic"/></AdditionalOutputCycle>
-                      <Amount><ModValue Insert="$AdditionalGoods_SlotBuildings_Amount_Epic"/></Amount>
+                      <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_SlotBuildings_Cycle_Rare"/></AdditionalOutputCycle>
+                      <Amount><ModValue Insert="$AdditionalGoods_SlotBuildings_Amount_Rare"/></Amount>
                     </Item>
                   </AdditionalOutput>
                 </FactoryUpgrade>
                 <MaintenanceUpgrade>
                   <MaintenanceFactorUpgrade>
-                    <Value><ModValue Insert="$AdditionalGoods_SlotBuildings_MaintenanceFactorUpgrade_Epic"/></Value>
+                    <Value><ModValue Insert="$AdditionalGoods_SlotBuildings_MaintenanceFactorUpgrade_Rare"/></Value>
                     <Percental>1</Percental>
                   </MaintenanceFactorUpgrade>
                   <WorkforceMaintenanceFactorUpgrade>
-                    <Value><ModValue Insert="$AdditionalGoods_SlotBuildings_WorkforceFactorUpgrade_Epic"/></Value>
+                    <Value><ModValue Insert="$AdditionalGoods_SlotBuildings_WorkforceFactorUpgrade_Rare"/></Value>
                     <Percental>1</Percental>
                   </WorkforceMaintenanceFactorUpgrade>
                 </MaintenanceUpgrade>

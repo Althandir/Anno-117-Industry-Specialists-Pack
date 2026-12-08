@@ -138,10 +138,6 @@
     {
       "default": "-10"
     },
-    "AreaUpgrade_Rare":
-    {
-      "default": "-20"
-    },
     "AreaUpgrade_Epic":
     {
       "default": "-35"

@@ -1,22 +1,22 @@
 <ModOps>
-<!-- Item Definition GUID:1600000154 - 1600000155 | LineID:1600000154 - 1600000155 -->
+<!-- Item Definition GUID:1600000200 - 1600000201 | LineID:1600000200 - 1600000201 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600000154</GUID>
-            <Name>Specialist AddSame-Area-HuntersEels-E</Name>
-            <IconFilename>data/base/graphics/icons/Indu-Pack/m_Hunter-E.png</IconFilename>
-            <InfoDescription>1600000155</InfoDescription>
+            <GUID>1600000200</GUID>
+            <Name>Specialist Area-HuntersEels-C</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/Area-HuntersEels-C.png</IconFilename>
+            <InfoDescription>1600000201</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope> 
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000155</GUID>
+                <GUID>1600000201</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
@@ -30,16 +30,16 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Economy</Niche> 
-            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>80249</BarkPool> <!-- <GUID>80249</GUID> -->
-            <Rarity>Epic</Rarity> 
+            <Niche>Agriculture</Niche> 
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
+            <BarkPool>83327</BarkPool> <!-- <GUID>83327</GUID> -->
+            <Rarity>Rare</Rarity> 
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000154</OasisId>
+            <OasisId>1600000200</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -54,26 +54,19 @@
             <Template>BuildingBuff</Template>
             <Values>
                 <Standard>
-                    <GUID>1600000155</GUID>
-                    <Name>Specialist AddSame-Area-HuntersEels-E BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/m_Hunter-E.png</IconFilename>
+                    <GUID>1600000201</GUID>
+                    <Name>Specialist Area-HuntersEels-C BuildingBuff</Name>
+                    <IconFilename>data/base/graphics/icons/Indu-Pack/Area-HuntersEels-C.png</IconFilename>
                 </Standard>
                 <Text>
-                    <OasisId>1600000154</OasisId>
+                    <OasisId>1600000200</OasisId>
                 </Text>
                 <Buff>
                     <SourceCategory>Item</SourceCategory>
                 </Buff>
                 <FactoryUpgrade>
-                  <AdditionalOutput>
-                    <Item>
-                      <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
-                      <AdditionalOutputCycle>12</AdditionalOutputCycle>
-                      <Amount>1</Amount>
-                    </Item>
-                  </AdditionalOutput>
                   <NeededAreaUpgrade>
-                    <Value><ModValue Insert="$AreaUpgrade_Epic"/></Value>
+                    <Value><ModValue Insert="$AreaUpgrade_Common"/></Value>
                     <Percental>1</Percental>
                   </NeededAreaUpgrade>
                 </FactoryUpgrade>
