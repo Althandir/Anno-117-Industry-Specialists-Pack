@@ -31,9 +31,9 @@
           </Effect>
           <Item>
             <Niche>Agriculture</Niche> 
-            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
+            <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
             <BarkPool>83327</BarkPool> <!-- <GUID>83327</GUID> -->
-            <Rarity>Rare</Rarity> 
+            <Rarity>Common</Rarity> 
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
