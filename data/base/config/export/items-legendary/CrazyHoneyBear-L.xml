@@ -111,11 +111,11 @@
             <AdditionalOutput>
               <Item>
                 <Product>2076</Product>
-                <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_Cycle_L_HoneyBear"/></AdditionalOutputCycle>
-                <Amount><ModValue Insert="$AdditionalGoods_Amount_L_HoneyBear"/></Amount>
+                <AdditionalOutputCycle>7</AdditionalOutputCycle>
+                <Amount>2</Amount>
               </Item>
               <Item>
-                <Product>2063</Product>
+                <Product>8405</Product>
                 <AdditionalOutputCycle>36</AdditionalOutputCycle>
                 <Amount>1</Amount>
               </Item>
@@ -145,12 +145,12 @@
             <AdditionalOutput>
               <Item>
                 <Product>2076</Product>
-                <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_Cycle_L_HoneyBear_Boosted"/></AdditionalOutputCycle>
-                <Amount><ModValue Insert="$AdditionalGoods_Amount_L_HoneyBear_Boosted"/></Amount>
+                <AdditionalOutputCycle>4</AdditionalOutputCycle>
+                <Amount>2</Amount>
               </Item>
               <Item>
-                <Product>2063</Product>
-                <AdditionalOutputCycle>12</AdditionalOutputCycle>
+                <Product>8405</Product>
+                <AdditionalOutputCycle>20</AdditionalOutputCycle>
                 <Amount>1</Amount>
               </Item>
             </AdditionalOutput>

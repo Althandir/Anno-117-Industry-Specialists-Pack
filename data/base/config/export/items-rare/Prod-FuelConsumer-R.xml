@@ -74,7 +74,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$Productivity_Rare*1.5"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
             <FuelDurationPercent><ModValue Insert="$Productivity_Rare*-1.5"/></FuelDurationPercent>
           </FactoryUpgrade>
