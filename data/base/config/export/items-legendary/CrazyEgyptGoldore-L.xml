@@ -107,7 +107,7 @@
         <FactoryUpgrade>
           <ProductivityUpgrade>
             <Value>-50</Value>
-            <Percental>1</Percental>
+            <Percental>0</Percental>
           </ProductivityUpgrade>
           <AdditionalOutput>
             <Item>
