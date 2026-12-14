@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID:1600000152 - 1600000153 + 1600000561  | LineID:1600000152 - 1600000153 + 1600000561 -->
+  <!-- Item Definition GUID:1600000152 - 1600000153 + 1600000561  | LineID:1600000152 - 1600000153 + 1600000561 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -12,7 +12,7 @@
             <InfoDescription>1600000153</InfoDescription>
           </Standard>
           <Effect>
-            <EffectScope>Radius</EffectScope> 
+            <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
@@ -36,10 +36,10 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Economy</Niche> 
+            <Niche>Economy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
             <BarkPool>80249</BarkPool> <!-- <GUID>80249</GUID> -->
-            <Rarity>Legendary</Rarity> 
+            <Rarity>Legendary</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -50,40 +50,40 @@
 
           <ItemWithBoost>
             <BoostCondition>
-            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-            <Values>
-              <PreConditionList>
-                <Condition>
-                  <Template>ConditionObjectCount</Template>
-                  <Values>
-                    <Condition/>
-                    <ConditionObjectCount>
-                      <Amount>3</Amount>
-                    </ConditionObjectCount>
-                    <ObjectFilter>
-                      <ObjectGUID>3168</ObjectGUID>
-                      <ObjectLocations>
-                        <Template>LocationFilter</Template>
-                        <Values>
-                          <LocationFilter>
-                            <ObjectLocations>
-                              <ObjectFilter>
-                                <Template>ObjectFilter</Template>
-                                <Values>
-                                  <ObjectFilter>
-                                    <UseContextObjects>1</UseContextObjects>
-                                  </ObjectFilter>
-                                </Values>
-                              </ObjectFilter>
-                            </ObjectLocations>
-                          </LocationFilter>
-                        </Values>
-                      </ObjectLocations>
-                    </ObjectFilter>
-                  </Values>
-                </Condition>
-              </PreConditionList>
-            </Values>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <Condition>
+                    <Template>ConditionObjectCount</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionObjectCount>
+                        <Amount>3</Amount>
+                      </ConditionObjectCount>
+                      <ObjectFilter>
+                        <ObjectGUID>3168</ObjectGUID>
+                        <ObjectLocations>
+                          <Template>LocationFilter</Template>
+                          <Values>
+                            <LocationFilter>
+                              <ObjectLocations>
+                                <ObjectFilter>
+                                  <Template>ObjectFilter</Template>
+                                  <Values>
+                                    <ObjectFilter>
+                                      <UseContextObjects>1</UseContextObjects>
+                                    </ObjectFilter>
+                                  </Values>
+                                </ObjectFilter>
+                              </ObjectLocations>
+                            </LocationFilter>
+                          </Values>
+                        </ObjectLocations>
+                      </ObjectFilter>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
             </BoostCondition>
             <BoostBuffs>
               <Item>
@@ -102,90 +102,90 @@
   <Group>
     <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000153</GUID>
-                    <Name>Specialist CrazyLatiumFisher-L BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyLatiumFisher-L.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000152</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <FactoryUpgrade>
-                  <AdditionalOutput>
-                    <Item>
-                      <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
-                      <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_Cycle_L_LatiumFisher"/></AdditionalOutputCycle>
-                      <Amount><ModValue Insert="$AdditionalGoods_Amount_L_LatiumFisher"/></Amount>
-                    </Item> 
-                    <Item>
-                      <Product>31697</Product>
-                      <AdditionalOutputCycle>32</AdditionalOutputCycle>
-                      <Amount>1</Amount>
-                    </Item>
-                    <Item>
-                      <Product>2144</Product>
-                      <AdditionalOutputCycle>48</AdditionalOutputCycle>
-                      <Amount>1</Amount>
-                    </Item>
-                    <Item>
-                      <Product>2073</Product>
-                      <AdditionalOutputCycle>86</AdditionalOutputCycle>
-                      <Amount>1</Amount>
-                    </Item>
-                  </AdditionalOutput>
-                </FactoryUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000153</GUID>
+            <Name>Specialist CrazyLatiumFisher-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyLatiumFisher-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000152</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>31697</Product>
+                <AdditionalOutputCycle>32</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>2144</Product>
+                <AdditionalOutputCycle>48</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>2073</Product>
+                <AdditionalOutputCycle>86</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
 
     <!-- Boosted BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000561</GUID>
-                    <Name>Specialist CrazyLatiumFisher-L BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyLatiumFisher-L.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000152</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <FactoryUpgrade>
-                  <AdditionalOutput>
-                    <Item>
-                      <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
-                      <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_Cycle_L_LatiumFisher_Boosted"/></AdditionalOutputCycle>
-                      <Amount><ModValue Insert="$AdditionalGoods_Amount_L_LatiumFisher_Boosted"/></Amount>
-                    </Item> 
-                    <Item>
-                      <Product>31697</Product>
-                      <AdditionalOutputCycle>8</AdditionalOutputCycle>
-                      <Amount>1</Amount>
-                    </Item>
-                    <Item>
-                      <Product>2144</Product>
-                      <AdditionalOutputCycle>48</AdditionalOutputCycle>
-                      <Amount>1</Amount>
-                    </Item>
-                    <Item>
-                      <Product>2073</Product>
-                      <AdditionalOutputCycle>86</AdditionalOutputCycle>
-                      <Amount>1</Amount>
-                    </Item>
-                  </AdditionalOutput>
-                </FactoryUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000561</GUID>
+            <Name>Specialist CrazyLatiumFisher-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/CrazyLatiumFisher-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000152</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
+                <AdditionalOutputCycle>1</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>31697</Product>
+                <AdditionalOutputCycle>8</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>2144</Product>
+                <AdditionalOutputCycle>48</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>2073</Product>
+                <AdditionalOutputCycle>86</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
   </Group>
 

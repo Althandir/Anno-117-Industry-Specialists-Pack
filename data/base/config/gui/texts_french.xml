@@ -36,7 +36,7 @@
       <LineId>1600000028</LineId>
     </Text>
 
-    <!-- Specialist AddMineral-QuarriesMines-E -->
+    <!-- Specialist AddMineral-Mountain-E -->
     <!-- Title -->
     <Text>
       <Text>Marcus Speculator, Mineral Expert</Text>
@@ -185,7 +185,7 @@
       <LineId>1600000561</LineId>
     </Text>
 
-    <!-- Specialist AddSame-Area-HuntersEels-E -->
+    <!-- Specialist Area-HuntersEels-E -->
     <!-- Title -->
     <Text>
       <Text>Silvius Vercannos, Experienced Hunter</Text>
@@ -233,7 +233,7 @@
       <LineId>1600000199</LineId>
     </Text>
 
-    <!-- Specialist AddSame-Area-HuntersEels-R -->
+    <!-- Specialist Area-HuntersEels-C -->
     <!-- Title -->
     <Text>
       <Text>Eager Huntress</Text>
@@ -389,7 +389,7 @@
       <LineId>1600000283</LineId>
     </Text>
 
-    <!-- Specialist AddMarble-Quarries-E -->
+    <!-- Specialist AddMarble-Quar-R -->
     <!-- Title -->
     <Text>
       <Text>Lucia Marmoria, Marble Geologist</Text>

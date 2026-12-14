@@ -1,0 +1,79 @@
+<ModOps>
+  <!-- Item Definition GUID:1600000200 - 1600000201 | LineID:1600000200 - 1600000201 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000200</GUID>
+            <Name>Specialist Area-HuntersEels-C</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/Area-HuntersEels-C.png</IconFilename>
+            <InfoDescription>1600000201</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000201</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>51906</GUID>
+              </Item>
+              <Item>
+                <GUID>5299</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Agriculture</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
+            <BarkPool>83327</BarkPool> <!-- <GUID>83327</GUID> -->
+            <Rarity>Common</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000200</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingEffect Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000201</GUID>
+            <Name>Specialist Area-HuntersEels-C BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/Area-HuntersEels-C.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000200</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <NeededAreaUpgrade>
+              <Value><ModValue Insert="$AreaUpgrade_Common"/></Value>
+              <Percental>1</Percental>
+            </NeededAreaUpgrade>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+
+</ModOps>

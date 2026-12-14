@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID:1600000250 - 1600000251 | LineID:1600000250 - 1600000251 --> 
+  <!-- Item Definition GUID:1600000250 - 1600000251 | LineID:1600000250 - 1600000251 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -21,16 +21,16 @@
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>50611</GUID> 
+                <GUID>50611</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Economy</Niche> 
+            <Niche>Economy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
             <BarkPool>80248</BarkPool> <!-- <GUID>80248</GUID> -->
-            <Rarity>Epic</Rarity> 
+            <Rarity>Epic</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -47,30 +47,30 @@
   <Group>
     <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-              <Standard>
-                  <GUID>1600000251</GUID>
-                  <Name>Specialist Prod-Dressers-E BuildingBuff</Name>
-                  <IconFilename>data/base/graphics/icons/Indu-Pack/m_Prod-Dressers-E.png</IconFilename>
-              </Standard>
-              <Text>
-                  <OasisId>1600000250</OasisId>
-              </Text>
-              <Buff>
-                  <SourceCategory>Item</SourceCategory>
-              </Buff>
-              <FactoryUpgrade>
-                <ProductivityUpgrade>
-                  <Value><ModValue Insert="$Productivity_Epic"/></Value>
-                  <Percental>1</Percental>
-                </ProductivityUpgrade>
-              </FactoryUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000251</GUID>
+            <Name>Specialist Prod-Dressers-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/m_Prod-Dressers-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000250</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <ProductivityUpgrade>
+              <Value><ModValue Insert="$Productivity_Epic"/></Value>
+              <Percental>0</Percental>
+            </ProductivityUpgrade>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
   </Group>
 
 </ModOps>

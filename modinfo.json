@@ -102,45 +102,9 @@
     {
       "default": "50"
     },
-    "AdditionalGoods_Amount_L_LatiumFisher":
-    {
-      "default": "1"
-    },
-    "AdditionalGoods_Cycle_L_LatiumFisher":
-    {
-      "default": "2"
-    },
-    "AdditionalGoods_Amount_L_LatiumFisher_Boosted":
-    {
-      "default": "2"
-    },
-    "AdditionalGoods_Cycle_L_LatiumFisher_Boosted":
-    {
-      "default": "1"
-    },
-    "AdditionalGoods_Amount_L_HoneyBear":
-    {
-      "default": "2"
-    },
-    "AdditionalGoods_Cycle_L_HoneyBear":
-    {
-      "default": "7"
-    },
-    "AdditionalGoods_Amount_L_HoneyBear_Boosted":
-    {
-      "default": "2"
-    },
-    "AdditionalGoods_Cycle_L_HoneyBear_Boosted":
-    {
-      "default": "4"
-    },
     "AreaUpgrade_Common":
     {
       "default": "-10"
-    },
-    "AreaUpgrade_Rare":
-    {
-      "default": "-20"
     },
     "AreaUpgrade_Epic":
     {

@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID:1600000139 - 1600000140 | LineID:1600000139 - 1600000140 --> 
+  <!-- Item Definition GUID:1600000139 - 1600000140 | LineID:1600000139 - 1600000140 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -27,10 +27,10 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Economy</Niche> 
+            <Niche>Economy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
             <BarkPool>83333</BarkPool> <!-- <GUID>83333</GUID> -->
-            <Rarity>Epic</Rarity> 
+            <Rarity>Epic</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -47,30 +47,30 @@
   <Group>
     <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-              <Standard>
-                  <GUID>1600000140</GUID>
-                  <Name>Specialist Prod-Workshops-E BuildingBuff</Name>
-                  <IconFilename>data/base/graphics/icons/Indu-Pack/r_f_Prod-Workshops-E.png</IconFilename>
-              </Standard>
-              <Text>
-                  <OasisId>1600000139</OasisId>
-              </Text>
-              <Buff>
-                  <SourceCategory>Item</SourceCategory>
-              </Buff>
-              <FactoryUpgrade>
-                <ProductivityUpgrade>
-                  <Value><ModValue Insert="$Productivity_Epic"/></Value>
-                  <Percental>1</Percental>
-                </ProductivityUpgrade>
-              </FactoryUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000140</GUID>
+            <Name>Specialist Prod-Workshops-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-Pack/r_f_Prod-Workshops-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000139</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <ProductivityUpgrade>
+              <Value><ModValue Insert="$Productivity_Epic"/></Value>
+              <Percental>0</Percental>
+            </ProductivityUpgrade>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
   </Group>
 
 </ModOps>
