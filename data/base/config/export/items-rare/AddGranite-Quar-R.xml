@@ -64,7 +64,7 @@
           <FactoryUpgrade>
             <AdditionalOutput>
               <Item>
-                <Product>31709</Product>
+                <Product>2101</Product>
                 <AdditionalOutputCycle><ModValue Insert="$AdditionalGoods_SlotBuildings_Cycle_Rare"/></AdditionalOutputCycle>
                 <Amount><ModValue Insert="$AdditionalGoods_SlotBuildings_Amount_Rare"/></Amount>
               </Item>
