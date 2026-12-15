@@ -66,7 +66,7 @@
             <AdditionalOutput>
               <Item>
                 <Product>2117</Product>
-                <AdditionalOutputCycle>1</AdditionalOutputCycle>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
                 <Amount>1</Amount>
               </Item>
             </AdditionalOutput>
@@ -82,7 +82,7 @@
                 <Amount>1</Amount> <!-- Max +2 -->
               </Item>
             </InputAmountUpgrade>
-            <FuelDurationPercent>-25</FuelDurationPercent>
+            <FuelDurationPercent>-50</FuelDurationPercent>
           </FactoryUpgrade>
         </Values>
       </Asset>
