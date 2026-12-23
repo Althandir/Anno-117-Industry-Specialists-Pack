@@ -1,6 +1,6 @@
 {
   "ModID": "althandir-altdolphin-specialists-industry-pack",
-  "Version": "3.0.1",
+  "Version": "3.0.3",
   "Anno": 8,
   "IncompatibleIds": null,
   "ModDependencies": null,
@@ -199,17 +199,17 @@
     "Pastures_ModuleUpgrade_AmountInPercent_Epic":
     {
       "label": "ModuleCountUpgrade Pastures - Amount",
-      "default": "100"
+      "default": "50"
     },
     "Pastures_ModuleUpgrade_MaintenanceFactorUpgrade_Epic":
     {
       "label": "ModuleCountUpgrade Pastures - Maintenance",
-      "default": "200"
+      "default": "75"
     },
     "Pastures_ModuleUpgrade_WorkforceFactorUpgrade_Epic":
     {
       "label": "ModuleCountUpgrade Pastures - Maintenance",
-      "default": "200"
+      "default": "75"
     }
   }
 }
