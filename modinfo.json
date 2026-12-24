@@ -154,12 +154,12 @@
     "AdditionalGoods_SlotBuildings_MaintenanceFactorUpgrade_Rare":
     {
       "label": "Additional Goods SlotBuilding - Maintenance Value - Epic Specialists",
-      "default": "100"
+      "default": "200"
     },
     "AdditionalGoods_SlotBuildings_WorkforceFactorUpgrade_Rare":
     {
       "label": "Additional Goods SlotBuilding - Workforce Value - Epic Specialists",
-      "default": "100"
+      "default": "200"
     },
     "AdditionalGoods_Seaside_Amount_Epic":
     {
